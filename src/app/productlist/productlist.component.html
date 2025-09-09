@@ -1,0 +1,12 @@
+<h2>Product List</h2>
+
+<button class="back-home" routerLink="/">← Back to Home</button>
+
+<ul class="product-list">
+  <li *ngFor="let product of app.products; let i = index" class="product-card">
+    <div class="info">
+      <b>{{ product.name }}</b> - {{ product.price | currency:'PHP':'symbol-narrow':'1.2-2' }}
+    </div>
+    <button [routerLink]="['/products', i]">View Details</button>
+  </li>
+</ul>

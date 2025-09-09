@@ -1,0 +1,38 @@
+.home{
+  text-align: center;
+  margin-top: 5rem;
+  padding: 2rem;
+}
+
+.home h1{
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.home p{
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.home button{
+  padding: 0.9rem 2rem;
+  font-size: 1.1rem;
+  background-color: #007bff;
+  border: none;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.home button:hover{
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,37 @@
+h2{
+  margin-bottom: 1rem;
+}
+
+.product-details{
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background-color: #fff;
+  max-width: 500px;
+  margin: 0 auto;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.product-details p{
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.product-details b {
+  color: #333;
+}
+
+.product-details button{
+  background: none;
+  border: none;
+  color: #16324f;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding: 0;
+  margin-top: 1rem;
+  text-decoration: none;
+}
+
+.product-details button:hover{
+  text-decoration: underline;
+}
